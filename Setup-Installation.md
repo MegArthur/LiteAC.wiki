@@ -18,5 +18,5 @@
 > You can also use a client such as Lunar Client or Feather Client or directly use platform such as Modrint.
 
 4. Put the mod to the 'mods' folder. 
-5. S
+5. You can now play ! The mod will run behind.
 
