@@ -10,6 +10,13 @@
 > [!WARNING]
 > If using Windows, try downloading Python from the Microsoft Store if you have issues.
 
-3. Download Fabric
+3. Download and start Fabric.
+> [!NOTE]
+> In the future, other mod-loader will be supported.
+
+> [!TIP]
+> You can also use a client such as Lunar Client or Feather Client or directly use platform such as Modrint.
+
 4. Put the mod to the 'mods' folder. 
+5. S
 
